@@ -1,0 +1,771 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>麻花豆视频高清_麻花豆视频高清资源_高清播放体验</title>
+<meta name="description" content="麻花豆视频高清官方品牌页，聚焦高清画质观影体验，提供麻花豆视频高清内容精选、播放指南、专题策划与用户社区资讯，畅享清晰流畅的影视观赏。">
+<meta name="keywords" content="麻花豆视频高清,高清视频,视频资源,高清播放,影视观赏">
+<meta name="theme-color" content="#1b3b8b">
+<link rel="preconnect" href="https://picsum.photos">
+<style>
+:root{
+  --brand:#1b3b8b;
+  --brand-2:#2f6df6;
+  --accent:#ff7a3d;
+  --accent-soft:#ffe6d8;
+  --ink:#1c2333;
+  --ink-2:#46506b;
+  --line:#dde3f0;
+  --bg:#f4f7fd;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(27,59,139,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline;outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(1180px,92%);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;border-radius:8px;z-index:99}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;gap:18px;padding:12px 0}
+.logo{
+  font-weight:800;font-size:1.22rem;letter-spacing:.5px;
+  color:var(--brand);white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;gap:6px;margin-left:auto;flex-wrap:wrap}
+.nav-links a{
+  color:var(--ink-2);font-size:.94rem;padding:7px 11px;border-radius:9px;
+  transition:.2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--bg);color:var(--brand);text-decoration:none}
+.nav-cta{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff!important;font-weight:600;font-size:.9rem;
+  padding:9px 16px;border-radius:10px;border:none;cursor:pointer;
+  transition:transform .2s,box-shadow .2s;
+}
+.nav-cta:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(47,109,246,.35);text-decoration:none}
+.burger{display:none;margin-left:auto;background:none;border:1px solid var(--line);border-radius:9px;padding:8px 10px;cursor:pointer;font-size:1.1rem;color:var(--brand)}
+.mobile-menu{display:none;flex-direction:column;gap:2px;padding:6px 0 14px}
+.mobile-menu a{padding:10px 6px;border-radius:8px;color:var(--ink-2)}
+.mobile-menu a:hover{background:var(--bg);text-decoration:none}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 82% 18%, rgba(255,122,61,.22), transparent 42%),
+    radial-gradient(circle at 12% 78%, rgba(47,109,246,.28), transparent 46%),
+    linear-gradient(135deg,#12285e,#1b3b8b 52%,#2451b8);
+  color:#fff;
+  padding:74px 0 84px;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  padding:5px 13px;border-radius:999px;margin-bottom:18px;
+}
+.hero h1{font-size:2.6rem;line-height:1.28;font-weight:800;margin-bottom:16px}
+.hero h1 em{font-style:normal;color:#ffc7a6}
+.hero p.lead{font-size:1.03rem;color:#dde6ff;max-width:36em;margin-bottom:26px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:12px 24px;border-radius:12px;font-weight:600;
+  font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.22s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#ef6a2a;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.09);
+  border:1px solid rgba(255,255,255,.22);
+  border-radius:20px;padding:20px;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:14px;margin-bottom:14px}
+.hero-card h2{font-size:1.02rem;margin-bottom:6px}
+.hero-card p{font-size:.86rem;color:#cfdcff}
+.hero-stats{display:flex;gap:22px;margin-top:26px;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#ffd0b5}
+.hero-stats div span{font-size:.8rem;color:#c6d5ff}
+
+/* Sections */
+section{padding:64px 0}
+section.alt{background:#fff}
+.sec-head{max-width:760px;margin-bottom:34px}
+.sec-tag{
+  font-size:.78rem;font-weight:700;letter-spacing:2px;color:var(--accent);
+  text-transform:uppercase;margin-bottom:8px;display:block;
+}
+.sec-head h2{font-size:1.85rem;line-height:1.35;margin-bottom:12px}
+.sec-head p{color:var(--ink-2);font-size:.98rem}
+
+/* Cards grid */
+.grid{display:grid;gap:22px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 18px 38px rgba(27,59,139,.14);border-color:#c3d2f2}
+.card h3{font-size:1.08rem;margin-bottom:9px;color:var(--brand)}
+.card p{font-size:.92rem;color:var(--ink-2)}
+.card .tagline{display:inline-block;font-size:.74rem;color:var(--brand-2);background:#eaf1ff;border-radius:999px;padding:2px 10px;margin-bottom:10px}
+
+/* Feature list */
+.feature-row{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.feature-row img{border-radius:18px;box-shadow:var(--shadow)}
+.feature-list{list-style:none;display:grid;gap:16px;margin-top:18px}
+.feature-list li{display:flex;gap:12px;font-size:.94rem;color:var(--ink-2)}
+.feature-list b{color:var(--ink)}
+.dot{
+  flex:0 0 26px;height:26px;border-radius:8px;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand));
+  color:#fff;font-size:.78rem;display:grid;place-items:center;font-weight:700;
+}
+
+/* Filter + content list */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:7px 16px;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.pick-list{display:grid;gap:16px}
+.pick{
+  display:grid;grid-template-columns:96px 1fr auto;gap:18px;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;
+  transition:.2s;
+}
+.pick:hover{border-color:#c3d2f2;box-shadow:var(--shadow)}
+.pick img{width:96px;height:66px;object-fit:cover;border-radius:10px}
+.pick h3{font-size:1rem;margin-bottom:4px}
+.pick p{font-size:.85rem;color:var(--ink-2)}
+.pick .meta{font-size:.76rem;color:#7a86a3}
+.search-box{display:flex;gap:10px;margin-bottom:20px;flex-wrap:wrap}
+.search-box input{
+  flex:1 1 240px;padding:11px 15px;border:1px solid var(--line);border-radius:10px;
+  font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:transparent}
+.search-box button{
+  padding:11px 22px;border-radius:10px;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-weight:600;font-size:.9rem;
+}
+.search-box button:hover{background:var(--brand-2)}
+.empty-hint{display:none;padding:18px;background:var(--accent-soft);border-radius:12px;color:#a0410c;font-size:.9rem}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:16px 18px;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:14px;align-items:center;
+}
+.faq-q:hover{background:#f7faff}
+.faq-q .ic{color:var(--brand-2);transition:transform .25s;font-size:1.1rem}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.92rem}
+.faq-a p{padding:0 18px 16px}
+
+/* Community / interaction */
+.interact-bar{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.ibtn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:8px 16px;border-radius:999px;font-size:.85rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:7px;transition:.2s;
+}
+.ibtn:hover{border-color:var(--brand-2);color:var(--brand)}
+.ibtn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.ibtn.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* comment block */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;margin-top:18px}
+.comment-line{display:flex;gap:12px;padding:12px 0;border-bottom:1px dashed var(--line);font-size:.9rem;color:var(--ink-2)}
+.comment-line:last-child{border-bottom:none}
+.avatar{
+  flex:0 0 36px;height:36px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));color:#fff;
+  display:grid;place-items:center;font-size:.8rem;font-weight:700;
+}
+.comment-line b{color:var(--ink)}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:11px 22px;border-radius:10px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Back to top */
+#top-btn{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.2rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(27,59,139,.3);opacity:0;pointer-events:none;transition:.3s;z-index:120;
+}
+#top-btn.show{opacity:1;pointer-events:auto}
+#top-btn:hover{background:var(--brand-2)}
+
+/* Footer */
+footer.site{
+  background:#132a5e;color:#c6d5ff;padding:52px 0 26px;font-size:.9rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;margin-bottom:34px}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:14px}
+footer.site a{color:#c6d5ff;display:block;padding:4px 0;font-size:.88rem}
+footer.site a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:18px;font-size:.82rem;color:#8fa4d6;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:32px}
+  .hero h1{font-size:2.15rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .feature-row{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-links,.nav-cta{display:none}
+  .burger{display:block}
+  .mobile-menu.open{display:flex}
+  .hero{padding:52px 0 60px}
+  .hero h1{font-size:1.75rem}
+  section{padding:48px 0}
+  .sec-head h2{font-size:1.45rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .pick{grid-template-columns:80px 1fr}
+  .pick img{width:80px;height:58px}
+  .pick .meta{grid-column:1/-1;padding-left:0}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{gap:16px}
+  .hero-stats div strong{font-size:1.25rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a href="#top" class="logo" aria-label="麻花豆视频高清首页">麻花豆<span>视频高清</span></a>
+    <nav class="nav-links" aria-label="主导航">
+      <a href="#about">品牌介绍</a>
+      <a href="#features">高清特性</a>
+      <a href="#picks">内容精选</a>
+      <a href="#guide">观影指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#community">用户社区</a>
+      <a class="nav-cta" href="#picks">探索高清专区</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="打开导航菜单" aria-expanded="false" aria-controls="mobileMenu">☰</button>
+  </div>
+  <div class="wrap">
+    <nav class="mobile-menu" id="mobileMenu" aria-label="移动端导航">
+      <a href="#about">品牌介绍</a>
+      <a href="#features">高清特性</a>
+      <a href="#picks">内容精选</a>
+      <a href="#guide">观影指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#community">用户社区</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">清晰视界 · 品质观影</span>
+        <h1>麻花豆视频高清，让<em>每一帧画面</em>都值得细看</h1>
+        <p class="lead">麻花豆视频高清专注打磨流畅、清晰的观看体验，从片源整理到播放调优，让日常的影视欣赏更从容。无论你喜欢故事片、纪录片还是生活纪实，都能在这里找到合适的高清内容节奏。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#picks">浏览内容精选</a>
+          <a class="btn btn-ghost" href="#guide">了解播放指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1080P</strong><span>主流高清标准</span></div>
+          <div><strong>6+</strong><span>内容主题分区</span></div>
+          <div><strong>24h</strong><span>持续内容更新</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本周高清精选">
+        <img src="https://picsum.photos/seed/mahuatv-hero/560/340" alt="麻花豆视频高清本周精选画面，暖色调影厅氛围" loading="lazy" width="560" height="340">
+        <h2>本周高清焦点</h2>
+        <p>以自然光影与细腻画质为主题的纪实短片合集，适合在安静的夜晚慢慢观看，体会画面细节带来的沉浸感受。</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="about" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">品牌介绍</span>
+        <h2>关于麻花豆视频高清的品牌理念</h2>
+        <p>我们相信，高清不只是分辨率的数字，更是画面层次、色彩表现与播放流畅度的综合体验。麻花豆视频高清围绕这三个维度持续打磨，让观影变成一段值得投入的时间。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tagline">画质追求</span>
+          <h3>细节优先的画质整理</h3>
+          <p>麻花豆视频高清在内容上线前会对画面锐度、暗部层次与色彩饱和度做统一梳理，尽量避免忽明忽暗的观感差异，让高清画面在不同屏幕上都保持稳定表现。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">播放体验</span>
+          <h3>观看节奏更从容</h3>
+          <p>围绕起播速度与拖动响应，麻花豆视频高清优化了加载策略，减少等待带来的打断感。高清内容在播放中保持连贯，适合长时间连续观看。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">内容视野</span>
+          <h3>有温度的主题策划</h3>
+          <p>内容不以数量堆砌，而是围绕生活、自然、人文等方向做系列化整理。麻花豆视频高清希望每一次点开，都是与画面的一次安静对话。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap feature-row">
+      <div>
+        <span class="sec-tag">高清特性</span>
+        <h2>支撑麻花豆视频高清体验的四个细节</h2>
+        <p style="color:var(--ink-2);font-size:.96rem">高清观看的舒适感，往往来自一些看不见的工程细节。麻花豆视频高清从编码、解析到播放调度逐层优化，让画面与声音更贴合真实感受。</p>
+        <ul class="feature-list">
+          <li><span class="dot">1</span><span><b>自适应码率</b>：根据当前网络状况动态调整清晰度，减少卡顿，同时尽量避免画质突然下降带来的突兀感。</span></li>
+          <li><span class="dot">2</span><span><b>色彩还原</b>：对偏色与过曝画面做轻度校正，保留人物肤色与自然景物的真实观感。</span></li>
+          <li><span class="dot">3</span><span><b>音画同步</b>：播放过程中持续校准音轨与画面的时间轴，长片段观看也不易出现错位。</span></li>
+          <li><span class="dot">4</span><span><b>大屏适配</b>：在手机、平板与桌面显示器上保持画面比例与文字可读性，高清内容不因屏幕变化而失真。</span></li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://picsum.photos/seed/mahuatv-feature/620/440" alt="麻花豆视频高清画面色彩与细节展示，明暗层次清晰" loading="lazy" width="620" height="440">
+      </figure>
+    </div>
+  </section>
+
+  <section id="picks" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">内容精选</span>
+        <h2>麻花豆视频高清内容精选</h2>
+        <p>按主题浏览近期高清内容，使用下方标签或搜索框快速定位你感兴趣的条目。内容信息会持续补充，方便形成自己的观看清单。</p>
+      </div>
+
+      <div class="search-box">
+        <label for="pickSearch" class="skip">搜索高清内容</label>
+        <input id="pickSearch" type="search" placeholder="输入标题或主题关键词，例如：自然、人物、城市" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="内容标签筛选">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="自然">自然</button>
+        <button class="chip" data-tag="人物">人物</button>
+        <button class="chip" data-tag="城市">城市</button>
+        <button class="chip" data-tag="生活">生活</button>
+      </div>
+
+      <div class="pick-list" id="pickList">
+        <article class="pick" data-tag="自然" data-title="山野晨雾高清纪行">
+          <img src="https://picsum.photos/seed/mahuatv-p1/200/130" alt="山野晨雾高清纪行画面，清晨薄雾中的山林" loading="lazy" width="200" height="130">
+          <div>
+            <h3>山野晨雾高清纪行</h3>
+            <p>跟拍清晨山间的光线变化，高清镜头还原雾气流动的层次，适合喜欢自然风光的观众。</p>
+          </div>
+          <span class="meta">自然 · 2026</span>
+        </article>
+        <article class="pick" data-tag="人物" data-title="手艺人一天高清记录">
+          <img src="https://picsum.photos/seed/mahuatv-p2/200/130" alt="手艺人一天高清记录画面，工作台与工具特写" loading="lazy" width="200" height="130">
+          <div>
+            <h3>手艺人一天高清记录</h3>
+            <p>以高清视角呈现手艺人从备料到成品的完整过程，细节纹理清晰可见。</p>
+          </div>
+          <span class="meta">人物 · 2026</span>
+        </article>
+        <article class="pick" data-tag="城市" data-title="夜色街巷高清漫游">
+          <img src="https://picsum.photos/seed/mahuatv-p3/200/130" alt="夜色街巷高清漫游画面，灯光下的街道" loading="lazy" width="200" height="130">
+          <div>
+            <h3>夜色街巷高清漫游</h3>
+            <p>在夜晚的城市里慢慢行走，高清画面保留了霓虹与街灯的柔和过渡。</p>
+          </div>
+          <span class="meta">城市 · 2026</span>
+        </article>
+        <article class="pick" data-tag="生活" data-title="厨房里的高清午后">
+          <img src="https://picsum.photos/seed/mahuatv-p4/200/130" alt="厨房里的高清午后画面，窗边光线下摆放的餐具" loading="lazy" width="200" height="130">
+          <div>
+            <h3>厨房里的高清午后</h3>
+            <p>记录一个普通午后的做饭过程，画面温暖、节奏舒缓，适合放松时观看。</p>
+          </div>
+          <span class="meta">生活 · 2026</span>
+        </article>
+        <article class="pick" data-tag="自然" data-title="海岸线高清短章">
+          <img src="https://picsum.photos/seed/mahuatv-p5/200/130" alt="海岸线高清短章画面，海浪拍打礁石" loading="lazy" width="200" height="130">
+          <div>
+            <h3>海岸线高清短章</h3>
+            <p>用高清镜头观察潮汐与浪花，声音细节同样饱满，带来沉浸式自然体验。</p>
+          </div>
+          <span class="meta">自然 · 2026</span>
+        </article>
+        <article class="pick" data-tag="人物" data-title="音乐练习室高清侧记">
+          <img src="https://picsum.photos/seed/mahuatv-p6/200/130" alt="音乐练习室高清侧记画面，室内乐器与谱架" loading="lazy" width="200" height="130">
+          <div>
+            <h3>音乐练习室高清侧记</h3>
+            <p>走近日常练习的现场，高清画质让指尖动作与环境光线都清晰可辨。</p>
+          </div>
+          <span class="meta">人物 · 2026</span>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有找到匹配的高清内容，试试其他关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">观影指南</span>
+        <h2>如何更好地欣赏麻花豆视频高清内容</h2>
+        <p>高清体验不仅取决于内容本身，也与观看环境密切相关。以下建议可以帮助你获得更稳定的画面与更舒适的观看感受。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>网络与设备准备</h3>
+          <p>建议在稳定的无线网络环境下观看高清内容，并将设备亮度调整到不刺眼的区间。若在移动端观看，横屏模式能带来更完整的画面比例；在桌面端，全屏播放可以减少界面干扰，让注意力更集中在画面上。</p>
+        </article>
+        <article class="card">
+          <h3>观看节奏建议</h3>
+          <p>麻花豆视频高清的内容多为节奏舒缓的记录型题材，适合分段观看。连续观看较长时间后，可以适当休息，再回看时往往会注意到此前忽略的画面细节，这也是高清内容反复观看的乐趣之一。</p>
+        </article>
+        <article class="card">
+          <h3>画质与声音的配合</h3>
+          <p>画面清晰之外，声音同样影响整体感受。使用耳机时，环境音与人物对白会更有层次；使用外放设备时，适当降低音量可以避免长时间观看带来的听觉疲劳，让高清体验更平衡。</p>
+        </article>
+        <article class="card">
+          <h3>建立自己的高清片单</h3>
+          <p>把感兴趣的内容记录下来，按主题归类，是很多观众的习惯。麻花豆视频高清的内容精选区会持续补充新条目，你可以定期回来查看，逐步形成属于自己的高清观看清单。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">常见问题</span>
+        <h2>关于麻花豆视频高清的常见疑问</h2>
+        <p>整理了一些观众经常提到的问题，点击展开查看说明。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">麻花豆视频高清对设备有什么要求？<span class="ic">+</span></button>
+        <div class="faq-a"><p>主流桌面浏览器与移动端浏览器都可以正常浏览内容，建议保持浏览器为较新版本。在屏幕较小或性能有限的设备上，播放器会适当调整解码策略，以保证画面连贯。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">高清内容会自动调整清晰度吗？<span class="ic">+</span></button>
+        <div class="faq-a"><p>会根据网络状况进行自适应调整，尽量在流畅与清晰之间取得平衡。若网络波动较大，画面清晰度可能出现短时变化，恢复稳定后会逐步回到原有水平。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">内容精选多久更新一次？<span class="ic">+</span></button>
+        <div class="faq-a"><p>精选区会按主题不定期补充新条目，既有自然风光，也有人物记录与生活题材。建议关注内容精选区的标签变化，便于快速找到新加入的高清内容。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">观看时出现画面卡顿如何排查？<span class="ic">+</span></button>
+        <div class="faq-a"><p>可以先检查当前网络是否稳定，并尝试暂停片刻后继续播放。若仍不流畅，可降低同时运行的应用数量，或切换到更稳定的网络环境，高清画面会随之恢复。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">可以使用手机投屏观看吗？<span class="ic">+</span></button>
+        <div class="faq-a"><p>支持常见的投屏方式。投屏后画面比例会依据显示设备自动调整，建议在网络稳定的前提下使用，以获得更好的高清观看效果。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="community">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">用户社区</span>
+        <h2>和同好聊聊麻花豆视频高清内容</h2>
+        <p>看完喜欢的内容，不妨留下你的感受。下面是一些观众分享的观后感，你也可以参与互动。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>本周话题：你最喜欢的高清画面</h3>
+          <p>有人偏爱晨雾中的山野，有人喜欢夜晚街巷的灯光。不同题材带来的高清体验各不相同，哪一种画面最让你愿意停下来多看一会儿？</p>
+          <div class="interact-bar">
+            <button class="ibtn like-btn" data-base="128">❤ 喜欢 <span class="like-num">128</span></button>
+            <button class="ibtn save-btn">☆ 收藏</button>
+            <button class="ibtn copy-btn" data-copy="https://example.com/mahuatv-hd">🔗 复制链接</button>
+          </div>
+        </article>
+        <article class="card">
+          <h3>观看体验小调查</h3>
+          <p>你在观看高清内容时更在意画面细节还是播放流畅度？参与讨论，也可以分享自己调整观看环境的小技巧，帮助更多观众获得舒适的体验。</p>
+          <div class="interact-bar">
+            <button class="ibtn like-btn" data-base="96">❤ 喜欢 <span class="like-num">96</span></button>
+            <button class="ibtn save-btn">☆ 收藏</button>
+            <button class="ibtn share-btn">↗ 分享</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="comment-box" aria-label="用户评论">
+        <div class="comment-line">
+          <span class="avatar">林</span>
+          <div><b>林间漫步</b>：山野晨雾那一段的光线变化很舒服，高清画质下能看到雾气的层次，看完心情都安静下来。</div>
+        </div>
+        <div class="comment-line">
+          <span class="avatar">陈</span>
+          <div><b>陈小北</b>：最近常看厨房里的高清午后，节奏慢，画面也暖，适合下班后当作放松的内容。</div>
+        </div>
+        <div class="comment-line">
+          <span class="avatar">周</span>
+          <div><b>周周</b>：希望精选区能多一点城市夜晚的题材，霓虹灯下的高清画面很有故事感。</div>
+        </div>
+        <button class="ibtn" id="moreComment" style="margin-top:14px">展开更多评论</button>
+        <div id="extraComments" style="display:none">
+          <div class="comment-line">
+            <span class="avatar">吴</span>
+            <div><b>吴一凡</b>：投屏到电视上看海岸线短章效果很好，浪花细节清楚，声音也很有现场感。</div>
+          </div>
+          <div class="comment-line">
+            <span class="avatar">许</span>
+            <div><b>许清和</b>：建议第一次观看时先选一个安静的环境，高清内容需要一点耐心去感受细节。</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>麻花豆视频高清</h3>
+        <p style="color:#a9bce8;font-size:.87rem;line-height:1.8">专注高清观影体验与内容整理，让清晰的画面成为日常放松的一部分。页面内容会持续完善，欢迎常来看看。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <a href="#about">品牌介绍</a>
+        <a href="#features">高清特性</a>
+        <a href="#picks">内容精选</a>
+        <a href="#guide">观影指南</a>
+      </div>
+      <div>
+        <h3>内容主题</h3>
+        <a href="#picks">自然风光</a>
+        <a href="#picks">人物记录</a>
+        <a href="#picks">城市夜色</a>
+        <a href="#picks">生活日常</a>
+      </div>
+      <div>
+        <h3>帮助与支持</h3>
+        <a href="#faq">常见问题</a>
+        <a href="#community">用户社区</a>
+        <a href="#guide">播放建议</a>
+        <a href="#top">回到顶部</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 麻花豆视频高清 · 保留所有权利</span>
+      <span>高清内容仅供欣赏交流，页面信息以实际更新为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="top-btn" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"麻花豆视频高清",
+  "url":"https://example.com/mahuatv-hd",
+  "description":"麻花豆视频高清官方品牌页，聚焦高清画质观影体验，提供内容精选、播放指南与用户社区资讯。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/mahuatv-hd?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // Mobile nav
+  var burger=document.getElementById('burger');
+  var menu=document.getElementById('mobileMenu');
+  burger.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕':'☰';
+    burger.setAttribute('aria-label',open?'关闭导航菜单':'打开导航菜单');
+  });
+  menu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent='☰';
+    });
+  });
+
+  // Filter + search
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var picks=Array.prototype.slice.call(document.querySelectorAll('.pick'));
+  var searchInput=document.getElementById('pickSearch');
+  var searchBtn=document.getElementById('searchBtn');
+  var emptyHint=document.getElementById('emptyHint');
+  var activeTag='all';
+  var keyword='';
+
+  function applyFilter(){
+    var visible=0;
+    picks.forEach(function(p){
+      var tagOk=activeTag==='all'||p.getAttribute('data-tag')===activeTag;
+      var text=(p.getAttribute('data-title')+' '+p.textContent).toLowerCase();
+      var keyOk=keyword===''||text.indexOf(keyword)>-1;
+      var show=tagOk&&keyOk;
+      p.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyHint.style.display=visible===0?'block':'none';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active')});
+      c.classList.add('active');
+      activeTag=c.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  function doSearch(){
+    keyword=searchInput.value.trim().toLowerCase();
+    applyFilter();
+  }
+  searchBtn.addEventListener('click',doSearch);
+  searchInput.addEventListener('input',doSearch);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter')doSearch();
+  });
+
+  // FAQ
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var ans=item.querySelector('.faq-a');
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      ans.style.maxHeight=open?ans.scrollHeight+'px':'0';
+    });
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show')},2200);
+  }
+
+  // Likes
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('.like-num');
+      var base=parseInt(btn.getAttribute('data-base'),10);
+      var liked=btn.classList.toggle('liked');
+      if(liked){
+        numEl.textContent=base+1;
+        btn.firstChild.textContent='❤ 已喜欢 ';
+        showToast('已记录你的喜欢');
+      }else{
+        numEl.textContent=base;
+        btn.firstChild.textContent='❤ 喜欢 ';
+        showToast('已取消喜欢');
+      }
+    });
+  });
+
+  // Save
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  // Copy
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var text=btn.getAttribute('data-copy')||location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制链接');
+        });
+      }else{
+        showToast('当前浏览器不支持自动复制');
+      }
+    });
+  });
+
+  // Share
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'✓ 已分享提示':'↗ 分享';
+      showToast(on?'分享提示已展示，可复制页面地址分享':'已取消分享');
+    });
+  });
+
+  // More comments
+  var moreBtn=document.getElementById('moreComment');
+  var extra=document.getElementById('extraComments');
+  moreBtn.addEventListener('click',function(){
+    var open=extra.style.display==='none';
+    extra.style.display=open?'block':'none';
+    moreBtn.textContent=open?'收起评论':'展开更多评论';
+  });
+
+  // Back to top
+  var topBtn=document.getElementById('top-btn');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){topBtn.classList.add('show')}
+    else{topBtn.classList.remove('show')}
+  });
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
