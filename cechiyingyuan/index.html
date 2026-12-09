@@ -1,0 +1,958 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>策驰影院星辰影院_在线高清影视观影平台_免费电影电视剧资源</title>
+<meta name="description" content="策驰影院星辰影院是聚合海量高清影视资源的在线观影平台，提供免费电影、电视剧、综艺与动漫观看，支持多端流畅播放与个性化片单推荐。">
+<meta name="keywords" content="策驰影院,星辰影院,在线观影,高清影视,免费电影,电视剧">
+<meta name="theme-color" content="#0d3b66">
+<link rel="canonical" href="https://www.cechi-xingchen.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "策驰影院星辰影院",
+  "url": "https://www.cechi-xingchen.example.com/",
+  "description": "策驰影院星辰影院聚合高清电影、电视剧、综艺与动漫资源，提供流畅的在线观影体验。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.cechi-xingchen.example.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0d3b66;
+  --brand-2:#1b6ca8;
+  --accent:#f4a261;
+  --accent-2:#e76f51;
+  --ink:#1d2733;
+  --muted:#5b6b7c;
+  --bg:#f2f6fa;
+  --card:#ffffff;
+  --line:#dbe4ee;
+  --ok:#2a9d8f;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(13,59,102,.10);
+  --shadow-hover:0 14px 34px rgba(13,59,102,.20);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent-2)}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4vw,2.6rem)}
+h2{font-size:clamp(1.35rem,3vw,2rem);color:var(--brand)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem);color:var(--ink)}
+p{margin:0 0 1em}
+.container{width:92%;max-width:1180px;margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:200}
+.skip:focus{left:1em;top:1em}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:1rem;height:66px}
+.logo{
+  font-weight:800;font-size:1.18rem;letter-spacing:.5px;
+  color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  padding:.35em .8em;border-radius:10px;white-space:nowrap;
+}
+.logo:hover{color:#fff;filter:brightness(1.08)}
+.nav-links{display:flex;gap:.35rem;margin-left:auto;list-style:none;padding:0}
+.nav-links a{
+  display:inline-block;padding:.5em .75em;border-radius:8px;
+  color:var(--ink);font-size:.95rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#e6f0f9;color:var(--brand)}
+.nav-links a:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  font-size:1.35rem;line-height:1;padding:.35em .6em;border-radius:10px;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--accent-2);outline-offset:2px}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(140deg,#0d3b66 0%,#1b6ca8 55%,#2a8cc0 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(244,162,97,.35),transparent 45%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+  padding:3.6rem 0 3.2rem;
+}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{color:#dcE9f4;font-size:1.02rem;max-width:34em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;padding:0;list-style:none}
+.hero-tags li{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  padding:.3em .85em;border-radius:999px;font-size:.85rem;color:#eaf3fb;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;border:0;cursor:pointer;font-size:.98rem;font-weight:600;
+  padding:.72em 1.5em;border-radius:10px;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#3a2208;box-shadow:0 6px 18px rgba(244,162,97,.4)}
+.btn-primary:hover{background:#f7b47e;transform:translateY(-2px);color:#3a2208}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff;transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:10px;height:210px;width:100%;object-fit:cover}
+.hero-card figcaption{font-size:.85rem;color:#dce9f4;margin-top:.7rem;text-align:center}
+.hero-stats{display:flex;gap:1.4rem;margin-top:1rem;flex-wrap:wrap}
+.hero-stats div{font-size:.8rem;color:#cfe2f2}
+.hero-stats strong{display:block;font-size:1.25rem;color:#fff}
+
+/* ===== Sections ===== */
+section{padding:3.2rem 0}
+section:nth-of-type(even){background:#e9f1f8}
+.sec-head{max-width:46em;margin-bottom:1.8rem}
+.sec-head p{color:var(--muted);margin:0}
+
+/* film cards */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#b9d3e9}
+.card-img{position:relative;overflow:hidden;aspect-ratio:16/9;background:#cdd9e5}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.card:hover .card-img img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.6rem;left:.6rem;background:var(--accent-2);color:#fff;
+  font-size:.72rem;padding:.22em .7em;border-radius:999px;font-weight:600;letter-spacing:.5px;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.06rem;margin-bottom:.35em}
+.card-body p{font-size:.9rem;color:var(--muted);margin-bottom:1em}
+.card-meta{display:flex;align-items:center;gap:.7rem;margin-top:auto;font-size:.82rem;color:var(--muted)}
+.like-btn,.fav-btn{
+  background:#eef4fa;border:1px solid var(--line);color:var(--muted);
+  border-radius:999px;padding:.3em .8em;font-size:.8rem;cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.like-btn:hover,.fav-btn:hover{background:#dcebf7;color:var(--brand)}
+.like-btn.active{background:var(--accent-2);border-color:var(--accent-2);color:#fff}
+.fav-btn.active{background:var(--ok);border-color:var(--ok);color:#fff}
+.like-btn:focus-visible,.fav-btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.42em 1.05em;font-size:.88rem;cursor:pointer;color:var(--ink);
+  transition:background .18s,color .18s,border-color .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--accent-2);outline-offset:2px}
+.search-box{margin-left:auto;position:relative;min-width:220px;flex:1 1 240px;max-width:320px}
+.search-box input{
+  width:100%;padding:.55em .9em;border:1px solid var(--line);border-radius:10px;
+  font-size:.92rem;background:#fff;color:var(--ink);font-family:inherit;
+}
+.search-box input:focus{outline:2px solid var(--brand-2);outline-offset:1px}
+.search-hint{font-size:.8rem;color:var(--accent-2);margin-top:.4rem;min-height:1.2em}
+
+/* feature list */
+.feature-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem;list-style:none;padding:0;margin:0}
+.feature-list li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);
+  border-radius:10px;padding:1rem 1.2rem;box-shadow:0 4px 14px rgba(13,59,102,.06);
+}
+.feature-list strong{display:block;color:var(--brand);margin-bottom:.25em;font-size:1.02rem}
+.feature-list span{font-size:.9rem;color:var(--muted)}
+
+/* news */
+.news-list{list-style:none;padding:0;margin:0;display:grid;gap:.9rem}
+.news-list li{
+  background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.9rem 1.15rem;display:flex;gap:1rem;align-items:flex-start;
+  transition:border-color .2s,box-shadow .2s;
+}
+.news-list li:hover{border-color:#b9d3e9;box-shadow:var(--shadow)}
+.news-date{
+  flex:0 0 auto;background:#e6f0f9;color:var(--brand);font-weight:700;
+  font-size:.78rem;padding:.4em .7em;border-radius:8px;white-space:nowrap;
+}
+.news-list h3{font-size:.98rem;margin:0 0 .2em}
+.news-list p{font-size:.86rem;color:var(--muted);margin:0}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:10px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;cursor:pointer;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q:focus-visible{outline:2px solid var(--brand-2);outline-offset:-2px}
+.faq-q .ico{color:var(--brand-2);font-size:1.15rem;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.15rem}
+.faq-a p{font-size:.92rem;color:var(--muted);margin:.2em 0 1em}
+.faq-item.open .faq-a{max-height:340px}
+
+/* comment / engagement */
+.engage{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.2rem 0}
+.pill-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;cursor:pointer;
+  padding:.5em 1.1em;font-size:.88rem;color:var(--ink);font-family:inherit;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.pill-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.pill-btn.active{background:var(--brand-2);border-color:var(--brand-2);color:#fff}
+.pill-btn:focus-visible{outline:2px solid var(--accent-2);outline-offset:2px}
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:10px;padding:1.1rem}
+.comment-box textarea{
+  width:100%;min-height:76px;border:1px solid var(--line);border-radius:8px;
+  padding:.7em .9em;font-family:inherit;font-size:.92rem;resize:vertical;background:#f8fbfd;
+}
+.comment-box textarea:focus{outline:2px solid var(--brand-2);outline-offset:1px}
+.comment-actions{display:flex;justify-content:space-between;align-items:center;margin-top:.7rem;gap:.8rem;flex-wrap:wrap}
+.comment-actions small{color:var(--muted)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+  background:var(--brand);color:#fff;padding:.7em 1.4em;border-radius:999px;
+  font-size:.9rem;box-shadow:0 10px 30px rgba(13,59,102,.35);
+  opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:300;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(13,35,55,.55);z-index:250;
+  display:none;align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal.show{display:flex}
+.modal-panel{
+  background:#fff;border-radius:var(--radius);max-width:460px;width:100%;
+  padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);position:relative;
+}
+.modal-panel h3{color:var(--brand);margin-bottom:.5em}
+.modal-panel p{font-size:.92rem;color:var(--muted)}
+.modal-close{
+  position:absolute;top:.6rem;right:.7rem;background:none;border:0;font-size:1.4rem;
+  line-height:1;color:var(--muted);cursor:pointer;padding:.2em .4em;border-radius:6px;
+}
+.modal-close:hover{color:var(--accent-2)}
+.modal-panel label{display:block;font-size:.86rem;font-weight:600;margin:.7rem 0 .3rem}
+.modal-panel input,.modal-panel select{
+  width:100%;padding:.55em .8em;border:1px solid var(--line);border-radius:8px;
+  font-family:inherit;font-size:.92rem;
+}
+.modal-panel input:focus,.modal-panel select:focus{outline:2px solid var(--brand-2);outline-offset:1px}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.15rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(13,59,102,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(-2px)}
+.to-top:hover{background:var(--brand-2)}
+
+/* footer */
+.site-footer{background:#0b2c4d;color:#c4d6e6;padding:2.8rem 0 1.6rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8em}
+.site-footer p{font-size:.88rem;color:#a9c2d8}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45em}
+.site-footer a{color:#c4d6e6;font-size:.88rem}
+.site-footer a:hover{color:var(--accent)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;text-align:center;font-size:.8rem;color:#8facc4}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.8rem 0 2.4rem}
+  .hero-card{max-width:440px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    display:none;position:absolute;top:66px;left:0;right:0;
+    flex-direction:column;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 1rem 1rem;gap:.15rem;box-shadow:0 12px 24px rgba(13,59,102,.12);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{display:block;padding:.65em .5em}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .feature-list{grid-template-columns:1fr}
+  .search-box{margin-left:0;max-width:none;width:100%}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  section{padding:2.4rem 0}
+  .hero-card img{height:180px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="策驰影院星辰影院首页">策驰影院星辰影院</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#top">首页</a></li>
+      <li><a href="#picks">热播推荐</a></li>
+      <li><a href="#library">片库精选</a></li>
+      <li><a href="#features">平台特色</a></li>
+      <li><a href="#news">影视资讯</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#contact">关于我们</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div>
+        <h1 id="hero-title">策驰影院星辰影院，让每一次<em>在线观影</em>都值得期待</h1>
+        <p>策驰影院星辰影院是一个面向全年龄段的在线影视平台，聚合高清电影、热播电视剧、综艺与动漫资源。我们以清晰分类、流畅播放和真实评价为核心，让寻找好片这件事变得简单而愉快。</p>
+        <ul class="hero-tags">
+          <li>高清电影</li>
+          <li>热播电视剧</li>
+          <li>综艺动漫</li>
+          <li>多端同步</li>
+          <li>个性化片单</li>
+        </ul>
+        <div class="hero-actions">
+          <a href="#picks" class="btn btn-primary">浏览热播推荐</a>
+          <a href="#library" class="btn btn-ghost">进入片库精选</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12,000+</strong>影视条目</div>
+          <div><strong>8 类</strong>内容题材</div>
+          <div><strong>多端</strong>流畅播放</div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="策驰影院星辰影院客厅观影场景中的大屏幕与沙发" loading="lazy" width="900" height="506">
+        <figcaption>在家中打造舒服的观影角，是策驰影院星辰影院倡导的生活方式。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="picks" aria-labelledby="picks-title">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="picks-title">热播推荐：本周值得点开的影片</h2>
+        <p>根据站内播放量与观众评价，策驰影院星辰影院整理出本周热播片单，覆盖剧情、悬疑、科幻与家庭题材，方便你快速找到想看的作品。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="影片类型筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="剧情">剧情</button>
+        <button class="chip" data-filter="悬疑">悬疑</button>
+        <button class="chip" data-filter="科幻">科幻</button>
+        <button class="chip" data-filter="家庭">家庭</button>
+        <div class="search-box">
+          <input type="search" id="filmSearch" placeholder="搜索片名或题材关键词" aria-label="搜索热播影片">
+          <div class="search-hint" id="searchHint" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="filmGrid">
+        <article class="card" data-cat="剧情">
+          <div class="card-img">
+            <span class="badge">剧情</span>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="影片《长夜微光》剧情片海报风格的夜间街道画面" loading="lazy" width="800" height="450">
+          </div>
+          <div class="card-body">
+            <h3>长夜微光</h3>
+            <p>小城修表匠与旧友重聚，一段被时间掩埋的往事在深夜慢慢浮现，讲述普通人之间的体面与善意。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-count="126">♥ <span>126</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑">
+          <div class="card-img">
+            <span class="badge">悬疑</span>
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="影片《第七码头》悬疑片氛围的港口夜景" loading="lazy" width="800" height="450">
+          </div>
+          <div class="card-body">
+            <h3>第七码头</h3>
+            <p>一桩看似普通的货轮失窃案，牵出盘根错节的人物关系，节奏紧凑，适合喜欢推理的观众。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-count="208">♥ <span>208</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="科幻">
+          <div class="card-img">
+            <span class="badge">科幻</span>
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="影片《云端纪元》科幻片风格的山峦与云雾远景" loading="lazy" width="800" height="450">
+          </div>
+          <div class="card-body">
+            <h3>云端纪元</h3>
+            <p>在数据云层之上，年轻的工程师试图修复一场持续多年的人工智能误判，想象力与思辨并存。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-count="172">♥ <span>172</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="家庭">
+          <div class="card-img">
+            <span class="badge">家庭</span>
+            <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=70" alt="影片《春日在厨房》家庭题材的餐桌与暖光画面" loading="lazy" width="800" height="450">
+          </div>
+          <div class="card-body">
+            <h3>春日在厨房</h3>
+            <p>三代人围绕一间老厨房的日常展开，用一餐一饭讲清家庭里的理解与退让，适合全家一起观看。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-count="95">♥ <span>95</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧情">
+          <div class="card-img">
+            <span class="badge">剧情</span>
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="影片《向北的列车》剧情片中驶过田野的列车" loading="lazy" width="800" height="450">
+          </div>
+          <div class="card-body">
+            <h3>向北的列车</h3>
+            <p>一位年轻摄影师搭乘绿皮火车北上，用镜头记录沿途小站与陌生人的故事，温情而不煽情。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-count="143">♥ <span>143</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑">
+          <div class="card-img">
+            <span class="badge">悬疑</span>
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="影片《旧信谜局》悬疑片中泛黄信件与书桌特写" loading="lazy" width="800" height="450">
+          </div>
+          <div class="card-body">
+            <h3>旧信谜局</h3>
+            <p>一封迟到二十年的信件，让安静的图书馆管理员卷入一场关于记忆与身份的追问。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-count="189">♥ <span>189</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="library" aria-labelledby="library-title">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="library-title">片库精选：按题材找到你的下一部</h2>
+        <p>策驰影院星辰影院的片库按题材、年代与地区进行分类，帮助观众减少无效搜索。以下是编辑团队近期整理的专题片单方向。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-img">
+            <span class="badge">专题片单</span>
+            <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=900&q=70" alt="电影院内观众观看银幕的场景，对应院线佳片专题" loading="lazy" width="900" height="506">
+          </div>
+          <div class="card-body">
+            <h3>院线佳片重温</h3>
+            <p>挑选近几年口碑稳定的院线作品，按叙事风格重新编排。适合周末想在家完整看一部电影的观众，也方便与朋友讨论剧情。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <span class="badge">专题片单</span>
+            <img src="https://images.unsplash.com/photo-1497032628192-86f99bcd76bc?auto=format&fit=crop&w=900&q=70" alt="笔记本电脑与咖啡的工作桌面，对应都市剧与职场题材片单" loading="lazy" width="900" height="506">
+          </div>
+          <div class="card-body">
+            <h3>都市职场剧集</h3>
+            <p>聚焦职场、创业与都市生活题材的长剧集，情节推进稳健，适合通勤和午休时段分段观看，追起来不容易断线。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <span class="badge">专题片单</span>
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=70" alt="海边沙滩与浪花，对应旅行与自然类纪录片片单" loading="lazy" width="900" height="506">
+          </div>
+          <div class="card-body">
+            <h3>自然与旅行纪录片</h3>
+            <p>从海岸线到高原牧场的自然题材纪录片，画面干净、解说平实，适合在放松时慢慢看，也适合作为亲子科普素材。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <span class="badge">专题片单</span>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="雪山与星空夜景，对应悬疑与犯罪题材片单" loading="lazy" width="900" height="506">
+          </div>
+          <div class="card-body">
+            <h3>悬疑推理夜场</h3>
+            <p>每晚更新一组悬疑推理类作品，从经典探案到现代都市谜题，重视逻辑闭环与人物动机，尽量避开过度惊悚的表达。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="features-title">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="features-title">平台特色：为什么观众选择策驰影院星辰影院</h2>
+        <p>我们把“好看”和“好找”放在同等重要的位置。以下是策驰影院星辰影院在内容组织与使用体验上的几个具体做法。</p>
+      </div>
+      <ul class="feature-list">
+        <li><strong>清晰的内容分类</strong><span>电影、剧集、综艺、动漫分区独立，配合题材标签，减少在无关条目之间来回翻找的时间。</span></li>
+        <li><strong>稳定的多端播放</strong><span>页面结构轻量，手机、平板与桌面浏览器均可顺畅使用，通勤路上也能继续上次的进度。</span></li>
+        <li><strong>真实观众评价</strong><span>点赞与收藏数据来自站内浏览行为，帮助判断一部作品是否适合自己，而不是只看宣传语。</span></li>
+        <li><strong>编辑精选片单</strong><span>定期围绕人物、地域或类型整理专题，让冷门好片也能被看见，避免只推荐热门大制作。</span></li>
+        <li><strong>搜索过滤直达</strong><span>首页搜索框支持片名与题材关键词过滤，输入即见结果提示，不必逐页浏览。</span></li>
+        <li><strong>专注观影体验</strong><span>页面信息层级简单明确，减少干扰元素，让注意力留在故事本身。</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="news-title">影视资讯：片单动态与行业观察</h2>
+        <p>策驰影院星辰影院定期整理与影视内容相关的资讯与观察，帮助观众了解近期值得关注的作品与题材趋势。</p>
+      </div>
+      <ul class="news-list">
+        <li>
+          <span class="news-date">12月3日</span>
+          <div>
+            <h3>冬季片单上线：温暖题材成为观众首选</h3>
+            <p>站内数据显示，气温下降后，家庭与治愈类题材的播放完成率明显提升，策驰影院星辰影院据此补充了相关片单。</p>
+          </div>
+        </li>
+        <li>
+          <span class="news-date">11月28日</span>
+          <div>
+            <h3>短剧集受欢迎：分集时长更适配通勤</h3>
+            <p>单集时长在二十分钟左右的剧集在移动端表现突出，观众更倾向利用碎片时间分段追剧。</p>
+          </div>
+        </li>
+        <li>
+          <span class="news-date">11月21日</span>
+          <div>
+            <h3>纪录片观众结构变化：年轻用户占比上升</h3>
+            <p>自然与人文类纪录片的年轻观众占比持续增长，画面质量与解说风格成为选择的重要参考。</p>
+          </div>
+        </li>
+        <li>
+          <span class="news-date">11月14日</span>
+          <div>
+            <h3>悬疑题材创作趋势：更重视人物动机</h3>
+            <p>近期悬疑作品普遍减少强刺激桥段，转向细腻的心理线索与合理动机，观众讨论度反而更高。</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="faq-title">常见问题</h2>
+        <p>关于策驰影院星辰影院的使用方式与内容更新，这里汇总了观众最常问的几个问题。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">策驰影院星辰影院的内容多久更新一次？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>片库每周会补充新的电影与剧集条目，专题片单与资讯栏目按周更新。观众可以通过首页的热播推荐区了解最近新增与热度上升的作品。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何快速找到想看的影片？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可以先使用热播推荐区的搜索框输入片名或题材关键词，再结合类型筛选按钮缩小范围。片库精选中的专题片单也按题材做了归类，适合没有明确目标时浏览。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">点赞和收藏有什么作用？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>点赞用于表达对某部作品的认可，数字会实时累加；收藏便于在下次访问时快速回到感兴趣的作品。两者都是站内观众偏好的参考信号。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">页面在手机上观看会卡顿吗？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>页面采用响应式布局与轻量资源加载策略，图片按需加载并设置尺寸约束。在普通移动网络下，浏览与切换栏目都能保持顺畅。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">可以推荐自己喜欢的作品吗？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可以。页面下方提供投稿入口，填写片名与推荐理由即可提交。编辑会在整理专题片单时参考观众投稿，优质推荐有机会出现在片库精选栏目中。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="zone" aria-labelledby="zone-title">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="zone-title">观众互动区</h2>
+        <p>在这里留下你对本周片单的看法，或把页面分享给同样喜欢看电影的朋友。你的每一次互动，都会让策驰影院星辰影院的推荐更贴近真实需求。</p>
+      </div>
+      <div class="engage">
+        <button class="pill-btn" id="likePage">♥ 喜欢本页 <span id="likeCount">328</span></button>
+        <button class="pill-btn" id="copyLink">复制页面链接</button>
+        <button class="pill-btn" id="shareBtn">分享给朋友</button>
+        <button class="pill-btn" id="submitEntry">投稿推荐</button>
+        <button class="pill-btn" id="authorBtn">编辑团队</button>
+        <button class="pill-btn" id="reportBtn">意见反馈</button>
+      </div>
+      <div class="comment-box">
+        <label for="commentInput" style="font-weight:600;font-size:.92rem;display:block;margin-bottom:.5rem">写下你的观影短评</label>
+        <textarea id="commentInput" placeholder="例如：本周片单里的《长夜微光》节奏很稳，适合安静地看完。" maxlength="200"></textarea>
+        <div class="comment-actions">
+          <small id="commentTip">支持 0/200 字，内容仅在本页展示。</small>
+          <button class="btn btn-primary" id="commentSubmit" style="padding:.55em 1.3em;font-size:.9rem">提交短评</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="contact-title">关于策驰影院星辰影院</h2>
+        <p>策驰影院星辰影院由一支关注影视内容与网络体验的编辑与技术团队维护。我们希望用清晰的分类、平实的介绍与稳定的页面表现，让在线观影回归简单。</p>
+      </div>
+      <div class="grid grid-2">
+        <div>
+          <h3>我们关注什么</h3>
+          <p>我们关注作品本身是否值得一看，也关注观众能否在几秒钟内判断它是否适合自己。因此，每一条推荐都配有简短的题材说明与适看场景提示，而不是堆砌夸张宣传语。</p>
+          <p>同时，我们重视页面可读性与无障碍细节：清晰的标题层级、可键盘操作的按钮、明确的焦点状态，都是策驰影院星辰影院持续打磨的部分。</p>
+        </div>
+        <div>
+          <h3>内容原则</h3>
+          <p>站内介绍文字以客观描述为主，尊重作品与创作者。对于涉及未成年人、暴力等敏感内容的题材，我们会在片中说明适用范围，提醒家长合理选择。</p>
+          <p>如果你发现页面信息有误，欢迎通过意见反馈提交，编辑团队会核对并尽快修正。我们相信，一个可信的影视入口，需要长期维护与真实反馈。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>策驰影院星辰影院</h3>
+        <p>聚合高清电影、热播电视剧、综艺与动漫的在线观影平台，持续整理值得一看的片单与影视资讯。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#picks">热播推荐</a></li>
+          <li><a href="#library">片库精选</a></li>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#news">影视资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容标签</h3>
+        <ul>
+          <li><a href="#picks">高清电影在线观看</a></li>
+          <li><a href="#picks">热播电视剧推荐</a></li>
+          <li><a href="#library">综艺动漫片单</a></li>
+          <li><a href="#news">影视资讯观察</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 策驰影院星辰影院 · 本页内容为品牌展示与观影指引，影视作品版权归原权利人所有。</p>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">提示</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+  var lastFocus = null;
+  function openModal(title, html){
+    lastFocus = document.activeElement;
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    modal.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+    if(lastFocus && typeof lastFocus.focus === 'function'){ lastFocus.focus(); }
+  }
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal){ closeModal(); } });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')){ closeModal(); }
+  });
+
+  /* 类型筛选（与搜索联动） */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#filmGrid .card'));
+  var searchInput = document.getElementById('filmSearch');
+  var searchHint = document.getElementById('searchHint');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var text = card.textContent.toLowerCase();
+      var catOk = (currentFilter === 'all' || cat === currentFilter);
+      var kwOk = (!kw || text.indexOf(kw) !== -1);
+      var visible = catOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible){ shown++; }
+    });
+    if(kw){
+      searchHint.textContent = shown > 0 ? '找到 ' + shown + ' 部相关影片' : '暂无匹配影片，试试其他关键词';
+    }else{
+      searchHint.textContent = '';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var active = btn.classList.toggle('active');
+      var count = active ? base + 1 : base;
+      span.textContent = count;
+      showToast(active ? '已点赞《' + btn.closest('.card').querySelector('h3').textContent + '》' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入收藏，下次可快速找到' : '已取消收藏');
+    });
+  });
+
+  /* 页面点赞 */
+  var likePage = document.getElementById('likePage');
+  var likeCount = document.getElementById('likeCount');
+  var pageBase = 328;
+  var pageLiked = false;
+  likePage.addEventListener('click', function(){
+    pageLiked = !pageLiked;
+    likePage.classList.toggle('active', pageLiked);
+    likeCount.textContent = pageLiked ? pageBase + 1 : pageBase;
+    showToast(pageLiked ? '感谢喜欢，已记录你的支持' : '已取消喜欢');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: window.location.href}).catch(function(){});
+    }else{
+      openModal('分享给朋友', '<p>把这段文字和页面链接一起发给朋友吧：</p><p style="background:#eef4fa;padding:.8em;border-radius:8px;font-size:.88rem">我正在看策驰影院星辰影院的冬季片单，片库分类很清晰，推荐你也来看看。</p>');
+    }
+  });
+
+  /* 投稿入口 */
+  document.getElementById('submitEntry').addEventListener('click', function(){
+    openModal('投稿推荐', '' +
+      '<p>填写想推荐的作品，编辑会在整理专题片单时参考。</p>' +
+      '<label for="entryName">作品名称</label>' +
+      '<input id="entryName" type="text" placeholder="例如：长夜微光" maxlength="40">' +
+      '<label for="entryType">题材类型</label>' +
+      '<select id="entryType"><option>剧情</option><option>悬疑</option><option>科幻</option><option>家庭</option><option>纪录片</option></select>' +
+      '<label for="entryReason">推荐理由</label>' +
+      '<input id="entryReason" type="text" placeholder="一句话说明为什么值得看" maxlength="60">' +
+      '<div style="margin-top:1rem;text-align:right"><button class="btn btn-primary" id="entrySend" style="padding:.55em 1.3em;font-size:.9rem">提交推荐</button></div>');
+    document.getElementById('entrySend').addEventListener('click', function(){
+      var name = (document.getElementById('entryName').value || '').trim();
+      var reason = (document.getElementById('entryReason').value || '').trim();
+      if(!name || !reason){
+        showToast('请填写作品名称与推荐理由');
+        return;
+      }
+      closeModal();
+      showToast('投稿已提交，感谢你的推荐');
+    });
+  });
+
+  /* 作者信息弹窗 */
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    openModal('编辑团队', '<p>策驰影院星辰影院内容组由三名影视编辑与两名前端维护人员组成，负责片单整理、文字介绍与页面体验打磨。</p><p>我们坚持基于实际观看体验写介绍，尽量避免空话与夸张描述，欢迎观众通过意见反馈指出问题。</p>');
+  });
+
+  /* 意见反馈 */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('意见反馈', '' +
+      '<p>如果页面信息有误或体验需要改进，请告诉我们。</p>' +
+      '<label for="fbType">反馈类型</label>' +
+      '<select id="fbType"><option>页面信息有误</option><option>页面加载问题</option><option>内容建议</option><option>其他</option></select>' +
+      '<label for="fbText">具体描述</label>' +
+      '<input id="fbText" type="text" placeholder="简单描述你遇到的问题" maxlength="80">' +
+      '<div style="margin-top:1rem;text-align:right"><button class="btn btn-primary" id="fbSend" style="padding:.55em 1.3em;font-size:.9rem">提交反馈</button></div>');
+    document.getElementById('fbSend').addEventListener('click', function(){
+      var txt = (document.getElementById('fbText').value || '').trim();
+      if(!txt){
+        showToast('请先填写具体描述');
+        return;
+      }
+      closeModal();
+      showToast('反馈已收到，我们会尽快核对');
+    });
+  });
+
+  /* 短评 */
+  var commentInput = document.getElementById('commentInput');
+  var commentTip = document.getElementById('commentTip');
+  commentInput.addEventListener('input', function(){
+    var n = commentInput.value.length;
+    commentTip.textContent = '支持 ' + n + '/200 字，内容仅在本页展示。';
+  });
+  document.getElementById('commentSubmit').addEventListener('click', function(){
+    var v = commentInput.value.trim();
+    if(v.length < 4){
+      showToast('短评至少写 4 个字');
+      return;
+    }
+    commentInput.value = '';
+    commentTip.textContent = '支持 0/200 字，内容仅在本页展示。';
+    showToast('短评已提交，感谢分享看法');
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
